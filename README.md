@@ -52,13 +52,21 @@
 
 The full list is on [my website](https://mahanafy.github.io/#publications).
 
-### Tools
+### Skills and tools
 
-**Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![MATLAB](https://img.shields.io/badge/MATLAB-E16737) ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![VHDL](https://img.shields.io/badge/VHDL-5C2D91)
+**Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![MATLAB and Simulink](https://img.shields.io/badge/MATLAB_%26_Simulink-E16737) ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![VHDL](https://img.shields.io/badge/VHDL-5C2D91)
 
-**Machine learning and vision:** ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+**EEG and BCI:** ![OpenBCI EEG cap](https://img.shields.io/badge/OpenBCI_EEG_Cap-1F4E79) ![Motor imagery](https://img.shields.io/badge/Motor_Imagery-6A1B9A) ![Signal processing](https://img.shields.io/badge/Signal_Processing-00695C)
 
-**Robotics and hardware:** ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-F58113) ![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?logo=raspberrypi&logoColor=white)
+**Machine learning and vision:** ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68)
+
+**Data analysis:** ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)
+
+**Robotics and simulation:** ![ROS and ROS 2](https://img.shields.io/badge/ROS_%2F_ROS_2-22314E?logo=ros&logoColor=white) ![RViz](https://img.shields.io/badge/RViz-3A5F8A) ![Gazebo](https://img.shields.io/badge/Gazebo-F58113) ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-76B900?logo=nvidia&logoColor=white)
+
+**Hardware:** ![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?logo=raspberrypi&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white) ![Proteus](https://img.shields.io/badge/Proteus-1C79B3)
+
+**Systems and version control:** ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?logo=linux&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6)
 
 ### Awards
 
