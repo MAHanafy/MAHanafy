@@ -10,7 +10,7 @@
   <a href="https://scholar.google.com/citations?user=9N1AxUoAAAAJ&hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-Publications-4285F4?logo=googlescholar&logoColor=white"></a>
   <a href="https://orcid.org/0009-0000-3855-9502"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0000--3855--9502-A6CE39?logo=orcid&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/mahanafy/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-mahanafy-0A66C2"></a>
-  <a href="mailto:mohamed.hanafy@louisville.edu"><img alt="Email" src="https://img.shields.io/badge/Email-mohamed.hanafy%40louisville.edu-555555"></a>
+  <a href="mailto:mohamed.hanafy@louisville.edu"><img alt="Email" src="https://img.shields.io/badge/Email-mohamed.hanafy%40louisville.edu-AD0000?logo=microsoftoutlook&logoColor=white"></a>
     <a href="mailto:mahanafy9@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-mahanafy9%40gmail.com-D14836?logo=gmail&logoColor=white"></a>
 </p>
 
