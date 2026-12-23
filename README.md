@@ -2,7 +2,8 @@
 
 <p align="center">
   <b>Ph.D. Candidate, Electrical and Computer Engineering</b><br>
-  EEG brain-computer interfaces · Human-robot interaction · Assistive robotics
+  EEG brain-computer interfaces · Human-robot interaction · Assistive robotics<br><br>
+  <b>Open to US R&amp;D roles in 2027</b>
 </p>
 
 <p align="center">
@@ -20,8 +21,16 @@
 
 - Graduate Research Assistant at the Louisville Automation and Robotics Research Institute (LARRI), University of Louisville, advised by Dr. Dan O. Popa
 - I decode what a person intends from EEG and use it to steer assistive robots
-- Dissertation: *Robust Brain-Computer and Multimodal Interfaces for Adaptive Shared Control in Human-Robot Interaction*, expected August 2027
+- Dissertation: *Robust Brain-Computer and Multimodal Interfaces for Adaptive Shared Control in Human-Robot Interaction*, expected 2027
 - Based in Louisville, Kentucky. I speak Arabic and English
+
+### Demo
+
+<p align="center">
+  <img alt="A person wearing an EEG cap steers a simulated robot through a maze" src="https://mahanafy.github.io/images/demo/eeg-robot-navigation.gif" width="520">
+</p>
+
+Imagined hand movements choose each turn while the robot drives itself. The first command was correct at 118 of 120 junctions, with three participants in simulation. ([Paper](https://nocworkshop.github.io/2026-IROS/resources/14/IROS2026_paper_14_Hanafy.pdf), shown at 3x speed)
 
 ### Research areas
 
